@@ -1,0 +1,17 @@
+.form{
+    display:flex;
+    flex-direction:column;
+    width:500px;
+    margin:auto;
+    gap:10px;
+}
+label{
+    font-weight:500;
+}
+input{
+    padding:10px;
+ 
+    border-radius:5px;
+    border:1px solid gray;
+    font-size:16px;
+}

@@ -1,0 +1,23 @@
+.navbar{
+    background-color: blue;
+    list-style: none;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    a{
+        color: white;
+    }
+    li{
+       border-bottom: 2px solid white;
+        &:hover{
+        a{
+color: black;
+        }
+        
+    }
+    }
+
+   
+}
